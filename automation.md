@@ -1,10 +1,3 @@
----
-type: "Operations Guide"
-title: "OpenWiki automation"
-description: "Local OpenWiki generation, review, and separate native Wiki publication for this profile repository."
-tags: ["openwiki", "local-workflow", "documentation", "operations"]
----
-
 # OpenWiki automation
 
 This repository has no application build, deployment service, scheduled CI job, or PR publication flow. OpenWiki generation is local-only. The temporary CLI-created `.github/workflows/openwiki-update.yml`, when present during startup, is generated output and is removed; it is not repository source or a supported publication mechanism.

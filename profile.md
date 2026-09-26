@@ -1,11 +1,3 @@
----
-type: "Concept"
-title: "Profile README"
-description: "The repository's public GitHub profile content and its current interests, projects, and external references."
-tags: ["profile", "readme", "projects"]
-resource: "https://github.com/stanley50z/stanley50z/blob/main/README.md"
----
-
 # Profile README
 
 [`README.md`](https://github.com/stanley50z/stanley50z/blob/main/README.md) is the repository's only substantive product-facing source. It presents Sida Cheng as an Electrical and Computer Engineering student at Carnegie Mellon University, interested in hardware products with embedded software and AI tools.

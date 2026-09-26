@@ -1,10 +1,3 @@
----
-type: "Guide"
-title: "Quickstart"
-description: "Navigate the profile repository, choose the right change surface, and validate documentation or automation changes."
-tags: ["quickstart", "navigation", "validation"]
----
-
 # Quickstart
 
 ## Map

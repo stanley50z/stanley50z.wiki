@@ -1,10 +1,3 @@
----
-type: "Reference"
-title: "Home"
-description: "Entry point for the stanley50z profile repository wiki and its OpenWiki publication process."
-tags: ["repository", "profile", "openwiki"]
----
-
 # stanley50z repository wiki
 
 This is a small GitHub profile repository. Its public content is the profile README, which identifies Sida Cheng's interests in embedded hardware, AI tools, and the OS Keyboard project. OpenWiki pages are generated and reviewed locally; they are published by a separate reviewed commit and push to the native Wiki repository.
